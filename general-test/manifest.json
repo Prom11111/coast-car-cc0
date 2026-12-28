@@ -27,15 +27,8 @@
    "view": "34",
    "face": "k:standard",
    "handsCardPx": null,
-   "note": "stand 34view reveal (the general)"
-  },
-  {
-   "file": "gen_standfront.png",
-   "pose": "stand",
-   "view": "front",
-   "face": "k:standard",
-   "handsCardPx": null,
-   "note": "stand front (letter beats)"
+   "ang": null,
+   "note": "stand 34view (the general)"
   },
   {
    "file": "gen_walk_00.png",
@@ -52,6 +45,7 @@
      1107.616191762766
     ]
    ],
+   "ang": 0,
    "note": "walk/A side t=0 (climb)"
   },
   {
@@ -69,6 +63,7 @@
      1098.309263406417
     ]
    ],
+   "ang": 0,
    "note": "walk/A side t=0.05 (climb)"
   },
   {
@@ -86,6 +81,7 @@
      1076.2497626341674
     ]
    ],
+   "ang": 0,
    "note": "walk/A side t=0.1 (climb)"
   },
   {
@@ -103,6 +99,7 @@
      1055.5257522393927
     ]
    ],
+   "ang": 0,
    "note": "walk/A side t=0.15 (climb)"
   },
   {
@@ -120,6 +117,7 @@
      1050.0219787117485
     ]
    ],
+   "ang": 0,
    "note": "walk/A side t=0.2 (climb)"
   },
   {
@@ -137,6 +135,7 @@
      1040.3552536500733
     ]
    ],
+   "ang": 0,
    "note": "walk/A side t=0.25 (climb)"
   },
   {
@@ -154,6 +153,7 @@
      1048.2183363448403
     ]
    ],
+   "ang": 0,
    "note": "walk/A side t=0.3 (climb)"
   },
   {
@@ -171,6 +171,7 @@
      1061.6844399641204
     ]
    ],
+   "ang": 0,
    "note": "walk/A side t=0.35 (climb)"
   },
   {
@@ -188,6 +189,7 @@
      952.9665097070512
     ]
    ],
+   "ang": 0,
    "note": "run/A side t=0 (downhill)"
   },
   {
@@ -205,6 +207,7 @@
      943.2092995361618
     ]
    ],
+   "ang": 0,
    "note": "run/A side t=0.05 (downhill)"
   },
   {
@@ -222,6 +225,7 @@
      960.4265159489482
     ]
    ],
+   "ang": 0,
    "note": "run/A side t=0.1 (downhill)"
   },
   {
@@ -239,6 +243,7 @@
      957.6301628360129
     ]
    ],
+   "ang": 0,
    "note": "run/A side t=0.15 (downhill)"
   },
   {
@@ -256,6 +261,7 @@
      952.9824988267251
     ]
    ],
+   "ang": 0,
    "note": "run/A side t=0.2 (downhill)"
   },
   {
@@ -273,6 +279,7 @@
      959.5191379706589
     ]
    ],
+   "ang": 0,
    "note": "run/A side t=0.25 (downhill)"
   },
   {
@@ -290,6 +297,7 @@
      941.1347065088557
     ]
    ],
+   "ang": 0,
    "note": "run/A side t=0.3 (downhill)"
   },
   {
@@ -307,194 +315,8 @@
      951.9869123349921
     ]
    ],
+   "ang": 0,
    "note": "run/A side t=0.35 (downhill)"
-  },
-  {
-   "file": "gen_think_00.png",
-   "pose": "m:react/idea@=0.5",
-   "view": "34",
-   "face": null,
-   "handsCardPx": [
-    [
-     294.239839258364,
-     1002.2804822249082
-    ],
-    [
-     430,
-     728.8823380072042
-    ]
-   ],
-   "note": "react/idea (emo_think A chin scratch) t=0.5"
-  },
-  {
-   "file": "gen_think_01.png",
-   "pose": "m:react/idea@=1.5",
-   "view": "34",
-   "face": null,
-   "handsCardPx": [
-    [
-     294.239839258364,
-     1002.2804822249082
-    ],
-    [
-     430,
-     726.9960510129133
-    ]
-   ],
-   "note": "react/idea (emo_think A chin scratch) t=1.5"
-  },
-  {
-   "file": "gen_think_02.png",
-   "pose": "m:react/idea@=3.5",
-   "view": "34",
-   "face": null,
-   "handsCardPx": [
-    [
-     294.239839258364,
-     972.2804822249082
-    ],
-    [
-     531.6402411124541,
-     536.1392364772289
-    ]
-   ],
-   "note": "react/idea (emo_think A chin scratch) t=3.5"
-  },
-  {
-   "file": "gen_pocket.png",
-   "pose": "m:gen_pocket/A@=0.2",
-   "view": "front",
-   "face": "k:standard",
-   "handsCardPx": [
-    [
-     294.239839258364,
-     1054.997351547457
-    ],
-    [
-     455,
-     1070
-    ]
-   ],
-   "note": "idle/A still + right hand re-posed to pocket wx55 wy640 (gen posing)"
-  },
-  {
-   "file": "gen_pull_0.png",
-   "pose": "m:gen_pull/A@=0",
-   "view": "front",
-   "face": "k:standard",
-   "handsCardPx": [
-    [
-     370,
-     1030
-    ],
-    [
-     445,
-     1040
-    ]
-   ],
-   "note": "pull reposed variant 0 (letter is 3D prop at hand landmarks)"
-  },
-  {
-   "file": "gen_pull_1.png",
-   "pose": "m:gen_pull/A@=0.9",
-   "view": "front",
-   "face": "k:standard",
-   "handsCardPx": [
-    [
-     352,
-     1003
-    ],
-    [
-     467.5,
-     1004
-    ]
-   ],
-   "note": "pull reposed variant 1 (letter is 3D prop at hand landmarks)"
-  },
-  {
-   "file": "gen_pull_2.png",
-   "pose": "m:gen_pull/A@=1.8",
-   "view": "front",
-   "face": "k:standard",
-   "handsCardPx": [
-    [
-     334,
-     976
-    ],
-    [
-     490,
-     968
-    ]
-   ],
-   "note": "pull reposed variant 2 (letter is 3D prop at hand landmarks)"
-  },
-  {
-   "file": "gen_pull_3.png",
-   "pose": "m:gen_pull/A@=2.7",
-   "view": "front",
-   "face": "k:standard",
-   "handsCardPx": [
-    [
-     316,
-     949
-    ],
-    [
-     512.5,
-     932
-    ]
-   ],
-   "note": "pull reposed variant 3 (letter is 3D prop at hand landmarks)"
-  },
-  {
-   "file": "gen_read.png",
-   "pose": "m:gen_read/A@=0.2",
-   "view": "front",
-   "face": "k:standard",
-   "handsCardPx": [
-    [
-     325,
-     975
-    ],
-    [
-     475,
-     975
-    ]
-   ],
-   "note": "idle/A still + both hands re-posed holding letter wx+-75 wy545 (gen posing)"
-  },
-  {
-   "file": "gen_swordup.png",
-   "pose": "m:gen_swordup/A@=0.2",
-   "view": "front",
-   "face": "k:standard",
-   "handsCardPx": [
-    [
-     294.239839258364,
-     1054.997351547457
-    ],
-    [
-     530,
-     720
-    ]
-   ],
-   "note": "idle/A still + right hand raised wx130 wy290 (sword 3D prop at hand)"
-  },
-  {
-   "file": "gen_sworddown.png",
-   "pose": "m:gen_sworddown/A@=0.2",
-   "view": "front",
-   "face": "k:standard",
-   "handsCardPx": [
-    [
-     294.239839258364,
-     1054.997351547457
-    ],
-    [
-     482.779134179975,
-     1070.1523878522626
-    ]
-   ],
-   "note": "idle/A still + right hand lowered wx85 wy660 (sword lowered)"
   },
   {
    "file": "gen_idle34.png",
@@ -511,7 +333,224 @@
      1066.9074713150576
     ]
    ],
-   "note": "idle/A still hold 34view (at summit looking at camp)"
+   "ang": 0,
+   "note": "idle/A still hold 34view (saw camp)"
+  },
+  {
+   "file": "gen_think_00.png",
+   "pose": "m:react/idea@=0.5",
+   "view": "34",
+   "face": null,
+   "handsCardPx": [
+    [
+     294.239839258364,
+     1002.2804822249082
+    ],
+    [
+     430,
+     728.8823380072042
+    ]
+   ],
+   "ang": 0,
+   "note": "react/idea emo_think A t=0.5"
+  },
+  {
+   "file": "gen_think_01.png",
+   "pose": "m:react/idea@=1.5",
+   "view": "34",
+   "face": null,
+   "handsCardPx": [
+    [
+     294.239839258364,
+     1002.2804822249082
+    ],
+    [
+     430,
+     726.9960510129133
+    ]
+   ],
+   "ang": 0,
+   "note": "react/idea emo_think A t=1.5"
+  },
+  {
+   "file": "gen_think_02.png",
+   "pose": "m:react/idea@=2.5",
+   "view": "34",
+   "face": null,
+   "handsCardPx": [
+    [
+     294.239839258364,
+     1002.2804822249082
+    ],
+    [
+     430,
+     726.0478735036286
+    ]
+   ],
+   "ang": 0,
+   "note": "react/idea emo_think A t=2.5"
+  },
+  {
+   "file": "gen_think_03.png",
+   "pose": "m:react/idea@=3.4",
+   "view": "34",
+   "face": null,
+   "handsCardPx": [
+    [
+     294.239839258364,
+     972.2804822249082
+    ],
+    [
+     531.6402411124541,
+     536.1392364772289
+    ]
+   ],
+   "ang": 0,
+   "note": "react/idea emo_think A t=3.4"
+  },
+  {
+   "file": "gen_carry_0.png",
+   "pose": "m:carry/A@=0",
+   "view": "front",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     305,
+     960
+    ],
+    [
+     495,
+     960
+    ]
+   ],
+   "ang": 0,
+   "note": "carry/A front t=0 (film 3D letter in both hands; move drawn props left out per puppets law)"
+  },
+  {
+   "file": "gen_carry_1.png",
+   "pose": "m:carry/A@=0.2",
+   "view": "front",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     315.5674167814015,
+     902.0088072546372
+    ],
+    [
+     505.30848221601383,
+     911.9248592784096
+    ]
+   ],
+   "ang": 0,
+   "note": "carry/A front t=0.2 (film 3D letter in both hands; move drawn props left out per puppets law)"
+  },
+  {
+   "file": "gen_carry_2.png",
+   "pose": "m:carry/A@=0.5",
+   "view": "front",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     299.14310235483396,
+     945.4355233540924
+    ],
+    [
+     489.0604605496859,
+     939.8322157337394
+    ]
+   ],
+   "ang": 0,
+   "note": "carry/A front t=0.5 (film 3D letter in both hands; move drawn props left out per puppets law)"
+  },
+  {
+   "file": "gen_carry_3.png",
+   "pose": "m:carry/A@=1",
+   "view": "front",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     314.8570480074804,
+     907.9500812427314
+    ],
+    [
+     504.6314078275522,
+     917.2070977643718
+    ]
+   ],
+   "ang": 0,
+   "note": "carry/A front t=1 (film 3D letter in both hands; move drawn props left out per puppets law)"
+  },
+  {
+   "file": "gen_sword_0.png",
+   "pose": "m:sword/A@=0.7",
+   "view": "front",
+   "face": null,
+   "handsCardPx": [
+    [
+     196.31164036453575,
+     982.0190460650253
+    ],
+    [
+     581.9847099744446,
+     718.740881040216
+    ]
+   ],
+   "ang": 0,
+   "note": "sword/A front Hero slash t=0.7 (film 3D sword follows moveHands hand+ang)"
+  },
+  {
+   "file": "gen_sword_1.png",
+   "pose": "m:sword/A@=0.85",
+   "view": "front",
+   "face": null,
+   "handsCardPx": [
+    [
+     237.2950658206132,
+     946.4816926542188
+    ],
+    [
+     705.1794175758517,
+     942.0038836018244
+    ]
+   ],
+   "ang": 0,
+   "note": "sword/A front Hero slash t=0.85 (film 3D sword follows moveHands hand+ang)"
+  },
+  {
+   "file": "gen_sword_2.png",
+   "pose": "m:sword/A@=0.95",
+   "view": "front",
+   "face": null,
+   "handsCardPx": [
+    [
+     240.4572361345088,
+     947.4194795975047
+    ],
+    [
+     713.4048505428154,
+     961.6190946220532
+    ]
+   ],
+   "ang": 0,
+   "note": "sword/A front Hero slash t=0.95 (film 3D sword follows moveHands hand+ang)"
+  },
+  {
+   "file": "gen_sword_3.png",
+   "pose": "m:sword/A@=1.6",
+   "view": "front",
+   "face": null,
+   "handsCardPx": [
+    [
+     240.4572361345088,
+     947.4194795975047
+    ],
+    [
+     713.4048505428154,
+     961.6190946220532
+    ]
+   ],
+   "ang": 0,
+   "note": "sword/A front Hero slash t=1.6 (film 3D sword follows moveHands hand+ang)"
   }
  ]
 }
