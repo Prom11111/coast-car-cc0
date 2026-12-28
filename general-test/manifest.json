@@ -1,0 +1,517 @@
+{
+ "repo": "Prom11111/ricks-clips-skill",
+ "commit": "3c39c32",
+ "cast": {
+  "general": {
+   "entry": {
+    "puppet": "cast:general",
+    "height": 1.8
+   },
+   "metrics": {
+    "px": 932.6629974670859,
+    "headPx": 300,
+    "hy": 643
+   },
+   "spec": {
+    "form": "dad",
+    "outfit": "napoleonic",
+    "hat": "HATS2.slouch via head_wear wear()",
+    "hair": "buzz via hair_lib withHair"
+   }
+  }
+ },
+ "phases": [
+  {
+   "file": "gen_stand34.png",
+   "pose": "stand",
+   "view": "34",
+   "face": "k:standard",
+   "handsCardPx": null,
+   "note": "stand 34view reveal (the general)"
+  },
+  {
+   "file": "gen_standfront.png",
+   "pose": "stand",
+   "view": "front",
+   "face": "k:standard",
+   "handsCardPx": null,
+   "note": "stand front (letter beats)"
+  },
+  {
+   "file": "gen_walk_00.png",
+   "pose": "m:walk/A@=0",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     560.5407660482372,
+     1067.9737685317382
+    ],
+    [
+     271.30418461294903,
+     1107.616191762766
+    ]
+   ],
+   "note": "walk/A side t=0 (climb)"
+  },
+  {
+   "file": "gen_walk_01.png",
+   "pose": "m:walk/A@=0.05",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     549.317732719091,
+     1061.6844399641204
+    ],
+    [
+     282.0979750774943,
+     1098.309263406417
+    ]
+   ],
+   "note": "walk/A side t=0.05 (climb)"
+  },
+  {
+   "file": "gen_walk_02.png",
+   "pose": "m:walk/A@=0.1",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     517.3572378189647,
+     1048.2183363448403
+    ],
+    [
+     312.83608971885735,
+     1076.2497626341674
+    ]
+   ],
+   "note": "walk/A side t=0.1 (climb)"
+  },
+  {
+   "file": "gen_walk_03.png",
+   "pose": "m:walk/A@=0.15",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     469.52497697379454,
+     1040.3552536500733
+    ],
+    [
+     358.8389292245936,
+     1055.5257522393927
+    ]
+   ],
+   "note": "walk/A side t=0.15 (climb)"
+  },
+  {
+   "file": "gen_walk_04.png",
+   "pose": "m:walk/A@=0.2",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     413.1029782967335,
+     1050.0219787117485
+    ],
+    [
+     413.10297829673345,
+     1050.0219787117485
+    ]
+   ],
+   "note": "walk/A side t=0.2 (climb)"
+  },
+  {
+   "file": "gen_walk_05.png",
+   "pose": "m:walk/A@=0.25",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     358.83892922459364,
+     1055.5257522393927
+    ],
+    [
+     469.52497697379454,
+     1040.3552536500733
+    ]
+   ],
+   "note": "walk/A side t=0.25 (climb)"
+  },
+  {
+   "file": "gen_walk_06.png",
+   "pose": "m:walk/A@=0.3",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     312.8360897188574,
+     1076.2497626341674
+    ],
+    [
+     517.3572378189647,
+     1048.2183363448403
+    ]
+   ],
+   "note": "walk/A side t=0.3 (climb)"
+  },
+  {
+   "file": "gen_walk_07.png",
+   "pose": "m:walk/A@=0.35",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     282.09797507749437,
+     1098.309263406417
+    ],
+    [
+     549.317732719091,
+     1061.6844399641204
+    ]
+   ],
+   "note": "walk/A side t=0.35 (climb)"
+  },
+  {
+   "file": "gen_run_00.png",
+   "pose": "m:run/A@=0",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     638.7072633659407,
+     961.9514132572472
+    ],
+    [
+     343.7657703403005,
+     952.9665097070512
+    ]
+   ],
+   "note": "run/A side t=0 (downhill)"
+  },
+  {
+   "file": "gen_run_01.png",
+   "pose": "m:run/A@=0.05",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     575.5974374967767,
+     948.6239136200369
+    ],
+    [
+     397.85547809411514,
+     943.2092995361618
+    ]
+   ],
+   "note": "run/A side t=0.05 (downhill)"
+  },
+  {
+   "file": "gen_run_02.png",
+   "pose": "m:run/A@=0.1",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     442.6353754810182,
+     957.9676803778924
+    ],
+    [
+     523.3499463587392,
+     960.4265159489482
+    ]
+   ],
+   "note": "run/A side t=0.1 (downhill)"
+  },
+  {
+   "file": "gen_run_03.png",
+   "pose": "m:run/A@=0.15",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     352.9577073111109,
+     949.2519897915786
+    ],
+    [
+     627.9824588565788,
+     957.6301628360129
+    ]
+   ],
+   "note": "run/A side t=0.15 (downhill)"
+  },
+  {
+   "file": "gen_run_04.png",
+   "pose": "m:run/A@=0.2",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     364.1543398952629,
+     945.3433798654706
+    ],
+    [
+     614.9186513033386,
+     952.9824988267251
+    ]
+   ],
+   "note": "run/A side t=0.2 (downhill)"
+  },
+  {
+   "file": "gen_run_05.png",
+   "pose": "m:run/A@=0.25",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     467.3269652772152,
+     958.6901156601465
+    ],
+    [
+     494.5407329763482,
+     959.5191379706589
+    ]
+   ],
+   "note": "run/A side t=0.25 (downhill)"
+  },
+  {
+   "file": "gen_run_06.png",
+   "pose": "m:run/A@=0.3",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     597.2564896056759,
+     947.7746303528181
+    ],
+    [
+     379.29209620135316,
+     941.1347065088557
+    ]
+   ],
+   "note": "run/A side t=0.3 (downhill)"
+  },
+  {
+   "file": "gen_run_07.png",
+   "pose": "m:run/A@=0.35",
+   "view": "side",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     636.0030399674812,
+     960.8188308280892
+    ],
+    [
+     346.08348634266974,
+     951.9869123349921
+    ]
+   ],
+   "note": "run/A side t=0.35 (downhill)"
+  },
+  {
+   "file": "gen_think_00.png",
+   "pose": "m:react/idea@=0.5",
+   "view": "34",
+   "face": null,
+   "handsCardPx": [
+    [
+     294.239839258364,
+     1002.2804822249082
+    ],
+    [
+     430,
+     728.8823380072042
+    ]
+   ],
+   "note": "react/idea (emo_think A chin scratch) t=0.5"
+  },
+  {
+   "file": "gen_think_01.png",
+   "pose": "m:react/idea@=1.5",
+   "view": "34",
+   "face": null,
+   "handsCardPx": [
+    [
+     294.239839258364,
+     1002.2804822249082
+    ],
+    [
+     430,
+     726.9960510129133
+    ]
+   ],
+   "note": "react/idea (emo_think A chin scratch) t=1.5"
+  },
+  {
+   "file": "gen_think_02.png",
+   "pose": "m:react/idea@=3.5",
+   "view": "34",
+   "face": null,
+   "handsCardPx": [
+    [
+     294.239839258364,
+     972.2804822249082
+    ],
+    [
+     531.6402411124541,
+     536.1392364772289
+    ]
+   ],
+   "note": "react/idea (emo_think A chin scratch) t=3.5"
+  },
+  {
+   "file": "gen_pocket.png",
+   "pose": "m:gen_pocket/A@=0.2",
+   "view": "front",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     294.239839258364,
+     1054.997351547457
+    ],
+    [
+     455,
+     1070
+    ]
+   ],
+   "note": "idle/A still + right hand re-posed to pocket wx55 wy640 (gen posing)"
+  },
+  {
+   "file": "gen_pull_0.png",
+   "pose": "m:gen_pull/A@=0",
+   "view": "front",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     370,
+     1030
+    ],
+    [
+     445,
+     1040
+    ]
+   ],
+   "note": "pull reposed variant 0 (letter is 3D prop at hand landmarks)"
+  },
+  {
+   "file": "gen_pull_1.png",
+   "pose": "m:gen_pull/A@=0.9",
+   "view": "front",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     352,
+     1003
+    ],
+    [
+     467.5,
+     1004
+    ]
+   ],
+   "note": "pull reposed variant 1 (letter is 3D prop at hand landmarks)"
+  },
+  {
+   "file": "gen_pull_2.png",
+   "pose": "m:gen_pull/A@=1.8",
+   "view": "front",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     334,
+     976
+    ],
+    [
+     490,
+     968
+    ]
+   ],
+   "note": "pull reposed variant 2 (letter is 3D prop at hand landmarks)"
+  },
+  {
+   "file": "gen_pull_3.png",
+   "pose": "m:gen_pull/A@=2.7",
+   "view": "front",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     316,
+     949
+    ],
+    [
+     512.5,
+     932
+    ]
+   ],
+   "note": "pull reposed variant 3 (letter is 3D prop at hand landmarks)"
+  },
+  {
+   "file": "gen_read.png",
+   "pose": "m:gen_read/A@=0.2",
+   "view": "front",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     325,
+     975
+    ],
+    [
+     475,
+     975
+    ]
+   ],
+   "note": "idle/A still + both hands re-posed holding letter wx+-75 wy545 (gen posing)"
+  },
+  {
+   "file": "gen_swordup.png",
+   "pose": "m:gen_swordup/A@=0.2",
+   "view": "front",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     294.239839258364,
+     1054.997351547457
+    ],
+    [
+     530,
+     720
+    ]
+   ],
+   "note": "idle/A still + right hand raised wx130 wy290 (sword 3D prop at hand)"
+  },
+  {
+   "file": "gen_sworddown.png",
+   "pose": "m:gen_sworddown/A@=0.2",
+   "view": "front",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     294.239839258364,
+     1054.997351547457
+    ],
+    [
+     482.779134179975,
+     1070.1523878522626
+    ]
+   ],
+   "note": "idle/A still + right hand lowered wx85 wy660 (sword lowered)"
+  },
+  {
+   "file": "gen_idle34.png",
+   "pose": "m:idle/A@=0.6",
+   "view": "34",
+   "face": "k:standard",
+   "handsCardPx": [
+    [
+     310.541745781504,
+     1105.6699301616788
+    ],
+    [
+     510.3224762970589,
+     1066.9074713150576
+    ]
+   ],
+   "note": "idle/A still hold 34view (at summit looking at camp)"
+  }
+ ]
+}
