@@ -1,0 +1,443 @@
+{
+ "dad": {
+  "puppet": "form:dad",
+  "height": 1.7
+ },
+ "metrics": {
+  "px": 932.6629974670859,
+  "headPx": 300,
+  "hy": 643
+ },
+ "card": {
+  "W": 800,
+  "H": 1500,
+  "CX": 400,
+  "GY": 1440
+ },
+ "phases": [
+  {
+   "file": "walk_00.png",
+   "move": "walk/A",
+   "styleName": "Bouncy cartoon",
+   "t": 0,
+   "face": "k:happy",
+   "blink": null,
+   "handsCardPx": [
+    [
+     560.5407660482372,
+     1067.9737685317382
+    ],
+    [
+     271.30418461294903,
+     1107.616191762766
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A Bouncy cartoon side, frozen",
+   "handsShiftedPx": [
+    [
+     560.5,
+     1068.0
+    ],
+    [
+     271.3,
+     1107.6
+    ]
+   ]
+  },
+  {
+   "file": "walk_01.png",
+   "move": "walk/A",
+   "styleName": "Bouncy cartoon",
+   "t": 0.05,
+   "face": "k:happy",
+   "blink": null,
+   "handsCardPx": [
+    [
+     549.317732719091,
+     1061.6844399641204
+    ],
+    [
+     282.0979750774943,
+     1098.309263406417
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A Bouncy cartoon side, frozen",
+   "handsShiftedPx": [
+    [
+     549.3,
+     1061.7
+    ],
+    [
+     282.1,
+     1098.3
+    ]
+   ]
+  },
+  {
+   "file": "walk_02.png",
+   "move": "walk/A",
+   "styleName": "Bouncy cartoon",
+   "t": 0.1,
+   "face": "k:happy",
+   "blink": null,
+   "handsCardPx": [
+    [
+     517.3572378189647,
+     1048.2183363448403
+    ],
+    [
+     312.83608971885735,
+     1076.2497626341674
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A Bouncy cartoon side, frozen",
+   "handsShiftedPx": [
+    [
+     517.4,
+     1048.2
+    ],
+    [
+     312.8,
+     1076.2
+    ]
+   ]
+  },
+  {
+   "file": "walk_03.png",
+   "move": "walk/A",
+   "styleName": "Bouncy cartoon",
+   "t": 0.15,
+   "face": "k:happy",
+   "blink": null,
+   "handsCardPx": [
+    [
+     469.52497697379454,
+     1040.3552536500733
+    ],
+    [
+     358.8389292245936,
+     1055.5257522393927
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A Bouncy cartoon side, frozen",
+   "handsShiftedPx": [
+    [
+     469.5,
+     1040.4
+    ],
+    [
+     358.8,
+     1055.5
+    ]
+   ]
+  },
+  {
+   "file": "walk_04.png",
+   "move": "walk/A",
+   "styleName": "Bouncy cartoon",
+   "t": 0.2,
+   "face": "k:happy",
+   "blink": null,
+   "handsCardPx": [
+    [
+     413.1029782967335,
+     1050.0219787117485
+    ],
+    [
+     413.10297829673345,
+     1050.0219787117485
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A Bouncy cartoon side, frozen",
+   "handsShiftedPx": [
+    [
+     413.1,
+     1050.0
+    ],
+    [
+     413.1,
+     1050.0
+    ]
+   ]
+  },
+  {
+   "file": "walk_05.png",
+   "move": "walk/A",
+   "styleName": "Bouncy cartoon",
+   "t": 0.25,
+   "face": "k:happy",
+   "blink": null,
+   "handsCardPx": [
+    [
+     358.83892922459364,
+     1055.5257522393927
+    ],
+    [
+     469.52497697379454,
+     1040.3552536500733
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A Bouncy cartoon side, frozen",
+   "handsShiftedPx": [
+    [
+     358.8,
+     1055.5
+    ],
+    [
+     469.5,
+     1040.4
+    ]
+   ]
+  },
+  {
+   "file": "walk_06.png",
+   "move": "walk/A",
+   "styleName": "Bouncy cartoon",
+   "t": 0.3,
+   "face": "k:happy",
+   "blink": null,
+   "handsCardPx": [
+    [
+     312.8360897188574,
+     1076.2497626341674
+    ],
+    [
+     517.3572378189647,
+     1048.2183363448403
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A Bouncy cartoon side, frozen",
+   "handsShiftedPx": [
+    [
+     312.8,
+     1076.2
+    ],
+    [
+     517.4,
+     1048.2
+    ]
+   ]
+  },
+  {
+   "file": "walk_07.png",
+   "move": "walk/A",
+   "styleName": "Bouncy cartoon",
+   "t": 0.35,
+   "face": "k:happy",
+   "blink": null,
+   "handsCardPx": [
+    [
+     282.09797507749437,
+     1098.309263406417
+    ],
+    [
+     549.317732719091,
+     1061.6844399641204
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A Bouncy cartoon side, frozen",
+   "handsShiftedPx": [
+    [
+     282.1,
+     1098.3
+    ],
+    [
+     549.3,
+     1061.7
+    ]
+   ]
+  },
+  {
+   "file": "sit_00.png",
+   "move": "sit/A",
+   "styleName": "Plop",
+   "t": 1.38,
+   "face": "k:open",
+   "blink": null,
+   "handsCardPx": [
+    [
+     512.8790553900814,
+     1142.375669481059
+    ],
+    [
+     492.17500006312395,
+     1142.394941696437
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "sit/A Plop side, landed/seated frozen (crate prop omitted, no +props)",
+   "handsShiftedPx": [
+    [
+     512.9,
+     1142.4
+    ],
+    [
+     492.2,
+     1142.4
+    ]
+   ]
+  },
+  {
+   "file": "sit_01.png",
+   "move": "sit/A",
+   "styleName": "Plop",
+   "t": 1.62,
+   "face": "k:happy",
+   "blink": null,
+   "handsCardPx": [
+    [
+     500.3404420394991,
+     1197.4564982990717
+    ],
+    [
+     479.6363777428447,
+     1197.4564982990717
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "sit/A Plop side, landed/seated frozen (crate prop omitted, no +props)",
+   "handsShiftedPx": [
+    [
+     500.3,
+     1197.5
+    ],
+    [
+     479.6,
+     1197.5
+    ]
+   ]
+  },
+  {
+   "file": "drive_00.png",
+   "move": "drive/A",
+   "styleName": "Sunday driver, both hands on wheel (gen posing)",
+   "t": 0,
+   "face": "k:smirk",
+   "blink": null,
+   "handsCardPx": [
+    [
+     524,
+     965
+    ],
+    [
+     524,
+     1048
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "drive/A Sunday driver base + both hands re-posed on wheel via wx/wy (NEW posing in this script); image shifted left by bx=260t to anchor",
+   "handsShiftedPx": [
+    [
+     524,
+     965
+    ],
+    [
+     524,
+     1048
+    ]
+   ]
+  },
+  {
+   "file": "drive_01.png",
+   "move": "drive/A",
+   "styleName": "Sunday driver, both hands on wheel (gen posing)",
+   "t": 0.45,
+   "face": "k:smirk",
+   "blink": null,
+   "handsCardPx": [
+    [
+     641,
+     967.3022034706023
+    ],
+    [
+     641,
+     1050.3022034706023
+    ]
+   ],
+   "shiftPx": 117,
+   "note": "drive/A Sunday driver base + both hands re-posed on wheel via wx/wy (NEW posing in this script); image shifted left by bx=260t to anchor",
+   "handsShiftedPx": [
+    [
+     524,
+     967.3
+    ],
+    [
+     524,
+     1050.3
+    ]
+   ]
+  },
+  {
+   "file": "drive_02.png",
+   "move": "drive/A",
+   "styleName": "Sunday driver, both hands on wheel (gen posing)",
+   "t": 0.9,
+   "face": "k:smirk",
+   "blink": null,
+   "handsCardPx": [
+    [
+     758,
+     962.047804984755
+    ],
+    [
+     758,
+     1045.047804984755
+    ]
+   ],
+   "shiftPx": 234,
+   "note": "drive/A Sunday driver base + both hands re-posed on wheel via wx/wy (NEW posing in this script); image shifted left by bx=260t to anchor",
+   "handsShiftedPx": [
+    [
+     524,
+     962.0
+    ],
+    [
+     524,
+     1045.0
+    ]
+   ]
+  },
+  {
+   "file": "drive_03.png",
+   "move": "drive/A",
+   "styleName": "Sunday driver, both hands on wheel (gen posing)",
+   "t": 1.35,
+   "face": "k:smirk",
+   "blink": null,
+   "handsCardPx": [
+    [
+     875,
+     966.4834981493138
+    ],
+    [
+     875,
+     1049.4834981493138
+    ]
+   ],
+   "shiftPx": 351,
+   "note": "drive/A Sunday driver base + both hands re-posed on wheel via wx/wy (NEW posing in this script); image shifted left by bx=260t to anchor",
+   "handsShiftedPx": [
+    [
+     524,
+     966.5
+    ],
+    [
+     524,
+     1049.5
+    ]
+   ]
+  }
+ ],
+ "finalSize": [
+  533,
+  1000
+ ]
+}
