@@ -1,0 +1,1 @@
+Emu War live app assets: frozen Rick Clips skill character phases (generated from Prom11111/ricks-clips-skill commit 3c39c32, see manifest.json), voice_trim.wav narration take and words.json word timings from the original emu30 project. Loaded live by the Emu War app. Owner repo: files can be removed or repo made private anytime.

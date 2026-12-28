@@ -1,0 +1,660 @@
+{
+ "repo": "Prom11111/ricks-clips-skill",
+ "commit": "3c39c3234c500a922d8fe0f2528dca0bd00e9cfe",
+ "cast": {
+  "meredith": {
+   "entry": {
+    "puppet": "cast:meredith",
+    "height": 1.78
+   },
+   "metrics": {
+    "px": 932.6629974670859,
+    "headPx": 300,
+    "hy": 643
+   },
+   "spec": {
+    "form": "dad",
+    "outfit": "armyOfficer",
+    "hat": "HATS2.slouch via head_wear wear()",
+    "hair": "buzz via hair_lib withHair"
+   }
+  },
+  "gunner1": {
+   "entry": {
+    "puppet": "cast:gunner1",
+    "height": 1.72
+   },
+   "metrics": {
+    "px": 929.6629974670859,
+    "headPx": 300,
+    "hy": 646
+   },
+   "spec": {
+    "form": "standard",
+    "outfit": "ww2Soldier",
+    "hat": "HATS2.slouch via head_wear wear()",
+    "hair": "buzz via hair_lib withHair"
+   }
+  },
+  "gunner2": {
+   "entry": {
+    "puppet": "cast:gunner2",
+    "height": 1.72
+   },
+   "metrics": {
+    "px": 929.6629974670859,
+    "headPx": 300,
+    "hy": 646
+   },
+   "spec": {
+    "form": "standard",
+    "outfit": "soldier",
+    "hat": "HATS2.slouch via head_wear wear()",
+    "hair": "buzz via hair_lib withHair"
+   }
+  },
+  "sergeant": {
+   "entry": {
+    "puppet": "cast:sergeant",
+    "height": 1.7
+   },
+   "metrics": {
+    "px": 932.6629974670859,
+    "headPx": 300,
+    "hy": 643
+   },
+   "spec": {
+    "form": "dad",
+    "outfit": "ww1",
+    "hat": "HATS2.slouch via head_wear wear()",
+    "hair": "buzz via hair_lib withHair"
+   }
+  }
+ },
+ "phases": [
+  {
+   "file": "mer_smirk.png",
+   "who": "meredith",
+   "pose": "stand",
+   "view": "34",
+   "face": "k:smirk",
+   "mouth": null,
+   "moveName": null,
+   "handsCardPx": null,
+   "shiftPx": 0,
+   "note": "stand 34view, k:smirk face (smirked beat)"
+  },
+  {
+   "file": "mer_talk_0.png",
+   "who": "meredith",
+   "pose": "m:inspect/A@=0.35",
+   "view": "front",
+   "face": "k:smirk",
+   "mouth": "AI",
+   "moveName": "Detective creep (inspect/A)",
+   "handsCardPx": [
+    [
+     330.5757410373137,
+     1041.9244631226895
+    ],
+    [
+     598.8551558915794,
+     777.9718949515377
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "inspect/A front frozen t=0.35 + VISEME AI (Birds lunch line)"
+  },
+  {
+   "file": "mer_talk_1.png",
+   "who": "meredith",
+   "pose": "m:inspect/A@=0.35",
+   "view": "front",
+   "face": "k:smirk",
+   "mouth": "E",
+   "moveName": "Detective creep (inspect/A)",
+   "handsCardPx": [
+    [
+     330.5757410373137,
+     1041.9244631226895
+    ],
+    [
+     598.8551558915794,
+     777.9718949515377
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "inspect/A front frozen t=0.35 + VISEME E (Birds lunch line)"
+  },
+  {
+   "file": "mer_talk_2.png",
+   "who": "meredith",
+   "pose": "m:inspect/A@=0.35",
+   "view": "front",
+   "face": "k:smirk",
+   "mouth": "O",
+   "moveName": "Detective creep (inspect/A)",
+   "handsCardPx": [
+    [
+     330.5757410373137,
+     1041.9244631226895
+    ],
+    [
+     598.8551558915794,
+     777.9718949515377
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "inspect/A front frozen t=0.35 + VISEME O (Birds lunch line)"
+  },
+  {
+   "file": "mer_talk_3.png",
+   "who": "meredith",
+   "pose": "m:inspect/A@=0.35",
+   "view": "front",
+   "face": "k:smirk",
+   "mouth": "U",
+   "moveName": "Detective creep (inspect/A)",
+   "handsCardPx": [
+    [
+     330.5757410373137,
+     1041.9244631226895
+    ],
+    [
+     598.8551558915794,
+     777.9718949515377
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "inspect/A front frozen t=0.35 + VISEME U (Birds lunch line)"
+  },
+  {
+   "file": "mer_talk_4.png",
+   "who": "meredith",
+   "pose": "m:inspect/A@=0.35",
+   "view": "front",
+   "face": "k:smirk",
+   "mouth": "rest",
+   "moveName": "Detective creep (inspect/A)",
+   "handsCardPx": [
+    [
+     330.5757410373137,
+     1041.9244631226895
+    ],
+    [
+     598.8551558915794,
+     777.9718949515377
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "inspect/A front frozen t=0.35 + VISEME rest (Birds lunch line)"
+  },
+  {
+   "file": "mer_walk_00.png",
+   "who": "meredith",
+   "pose": "m:walk/A@=0",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Bouncy cartoon (walk/A)",
+   "handsCardPx": [
+    [
+     560.5407660482372,
+     1067.9737685317382
+    ],
+    [
+     271.30418461294903,
+     1107.616191762766
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A side t=0 (arrives)"
+  },
+  {
+   "file": "mer_walk_01.png",
+   "who": "meredith",
+   "pose": "m:walk/A@=0.05",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Bouncy cartoon (walk/A)",
+   "handsCardPx": [
+    [
+     549.317732719091,
+     1061.6844399641204
+    ],
+    [
+     282.0979750774943,
+     1098.309263406417
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A side t=0.05 (arrives)"
+  },
+  {
+   "file": "mer_walk_02.png",
+   "who": "meredith",
+   "pose": "m:walk/A@=0.1",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Bouncy cartoon (walk/A)",
+   "handsCardPx": [
+    [
+     517.3572378189647,
+     1048.2183363448403
+    ],
+    [
+     312.83608971885735,
+     1076.2497626341674
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A side t=0.1 (arrives)"
+  },
+  {
+   "file": "mer_walk_03.png",
+   "who": "meredith",
+   "pose": "m:walk/A@=0.15",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Bouncy cartoon (walk/A)",
+   "handsCardPx": [
+    [
+     469.52497697379454,
+     1040.3552536500733
+    ],
+    [
+     358.8389292245936,
+     1055.5257522393927
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A side t=0.15 (arrives)"
+  },
+  {
+   "file": "mer_walk_04.png",
+   "who": "meredith",
+   "pose": "m:walk/A@=0.2",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Bouncy cartoon (walk/A)",
+   "handsCardPx": [
+    [
+     413.1029782967335,
+     1050.0219787117485
+    ],
+    [
+     413.10297829673345,
+     1050.0219787117485
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A side t=0.2 (arrives)"
+  },
+  {
+   "file": "mer_walk_05.png",
+   "who": "meredith",
+   "pose": "m:walk/A@=0.25",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Bouncy cartoon (walk/A)",
+   "handsCardPx": [
+    [
+     358.83892922459364,
+     1055.5257522393927
+    ],
+    [
+     469.52497697379454,
+     1040.3552536500733
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A side t=0.25 (arrives)"
+  },
+  {
+   "file": "mer_walk_06.png",
+   "who": "meredith",
+   "pose": "m:walk/A@=0.3",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Bouncy cartoon (walk/A)",
+   "handsCardPx": [
+    [
+     312.8360897188574,
+     1076.2497626341674
+    ],
+    [
+     517.3572378189647,
+     1048.2183363448403
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A side t=0.3 (arrives)"
+  },
+  {
+   "file": "mer_walk_07.png",
+   "who": "meredith",
+   "pose": "m:walk/A@=0.35",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Bouncy cartoon (walk/A)",
+   "handsCardPx": [
+    [
+     282.09797507749437,
+     1098.309263406417
+    ],
+    [
+     549.317732719091,
+     1061.6844399641204
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "walk/A side t=0.35 (arrives)"
+  },
+  {
+   "file": "mer_carry_00.png",
+   "who": "meredith",
+   "pose": "m:carry/A@=0",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Easy and proud (carry/A)",
+   "handsCardPx": [
+    [
+     534.484741234624,
+     972.2045050466161
+    ],
+    [
+     547.8266601858402,
+     976.2330260033917
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "carry/A side t=0 (packed up, crate is 3D prop in app)"
+  },
+  {
+   "file": "mer_carry_01.png",
+   "who": "meredith",
+   "pose": "m:carry/A@=0.3",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Easy and proud (carry/A)",
+   "handsCardPx": [
+    [
+     534.484741234624,
+     938.5851793628174
+    ],
+    [
+     547.8266601858402,
+     942.613700319593
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "carry/A side t=0.3 (packed up, crate is 3D prop in app)"
+  },
+  {
+   "file": "mer_carry_02.png",
+   "who": "meredith",
+   "pose": "m:carry/A@=0.6",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Easy and proud (carry/A)",
+   "handsCardPx": [
+    [
+     534.484741234624,
+     919.9278611792995
+    ],
+    [
+     547.8266601858402,
+     923.9563821360751
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "carry/A side t=0.6 (packed up, crate is 3D prop in app)"
+  },
+  {
+   "file": "mer_carry_03.png",
+   "who": "meredith",
+   "pose": "m:carry/A@=0.9",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Easy and proud (carry/A)",
+   "handsCardPx": [
+    [
+     534.484741234624,
+     961.8504745977312
+    ],
+    [
+     547.8266601858402,
+     965.8789955545069
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "carry/A side t=0.9 (packed up, crate is 3D prop in app)"
+  },
+  {
+   "file": "mer_tired.png",
+   "who": "meredith",
+   "pose": "m:idle/C@=0.2",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Truck gunner hands on handles (gen posing) (idle/C)",
+   "handsCardPx": [
+    [
+     684.255096236104,
+     919.9635271879256
+    ],
+    [
+     670.6739793876905,
+     958.4196345629487
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "idle/C side (withdrawal)"
+  },
+  {
+   "file": "g1_sit.png",
+   "who": "gunner1",
+   "pose": "m:sit/A@=1.5",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Plop (sit/A)",
+   "handsCardPx": [
+    [
+     492.58747733723226,
+     1191.716792634698
+    ],
+    [
+     473.0111169972712,
+     1191.716792634698
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "sit/A side landed t=1.5 (dam gun)"
+  },
+  {
+   "file": "g1_jam.png",
+   "who": "gunner1",
+   "pose": "m:inspect/A@=0.5",
+   "view": "front",
+   "face": "k:angry",
+   "mouth": "O",
+   "moveName": "Detective creep (inspect/A)",
+   "handsCardPx": [
+    [
+     336.9083341875845,
+     1036.1413652324354
+    ],
+    [
+     612.1412208808999,
+     784.3383904540652
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "inspect/A front k:angry (gun jammed)"
+  },
+  {
+   "file": "g2_00.png",
+   "who": "gunner2",
+   "pose": "m:idle/C@=0",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Truck gunner hands on handles (gen posing) (idle/C)",
+   "handsCardPx": [
+    [
+     644.6474952131832,
+     912.2756566350482
+    ],
+    [
+     632.6120642875561,
+     947.1067195228156
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "idle/C standing base + hands re-posed on gun handles via wx/wy (NEW posing here) t=0"
+  },
+  {
+   "file": "g2_01.png",
+   "who": "gunner2",
+   "pose": "m:idle/C@=0.3",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Truck gunner hands on handles (gen posing) (idle/C)",
+   "handsCardPx": [
+    [
+     674.0319364216309,
+     919.5071136746469
+    ],
+    [
+     661.2968030345014,
+     956.3301926634073
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "idle/C standing base + hands re-posed on gun handles via wx/wy (NEW posing here) t=0.3"
+  },
+  {
+   "file": "g2_02.png",
+   "who": "gunner2",
+   "pose": "m:idle/C@=0.6",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Truck gunner hands on handles (gen posing) (idle/C)",
+   "handsCardPx": [
+    [
+     667.3005338370992,
+     917.1085127515611
+    ],
+    [
+     654.8032712385332,
+     953.5351684558525
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "idle/C standing base + hands re-posed on gun handles via wx/wy (NEW posing here) t=0.6"
+  },
+  {
+   "file": "g2_03.png",
+   "who": "gunner2",
+   "pose": "m:idle/C@=0.9",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Truck gunner hands on handles (gen posing) (idle/C)",
+   "handsCardPx": [
+    [
+     633.4815083519138,
+     911.3664951260153
+    ],
+    [
+     622.1399458822838,
+     945.9876215227381
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "idle/C standing base + hands re-posed on gun handles via wx/wy (NEW posing here) t=0.9"
+  },
+  {
+   "file": "sg_thumbs.png",
+   "who": "sergeant",
+   "pose": "m:thumbs/A@=0.3",
+   "view": "side",
+   "face": "k:happy",
+   "mouth": null,
+   "moveName": "Cool (thumbs/A)",
+   "handsCardPx": [
+    [
+     415.92886795457827,
+     1111.1056919976274
+    ],
+    [
+     579.4555324566694,
+     930.0666160919657
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "thumbs/A side k:happy (camp orders)"
+  },
+  {
+   "file": "sg_shrug.png",
+   "who": "sergeant",
+   "pose": "m:shrug/A@=0.4",
+   "view": "front",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "No idea (shrug/A)",
+   "handsCardPx": [
+    [
+     113.07927666263788,
+     843.140644909128
+    ],
+    [
+     686.9207233373621,
+     843.140644909128
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "shrug/A front (birds still won)"
+  },
+  {
+   "file": "sg_wave.png",
+   "who": "sergeant",
+   "pose": "m:wave/A@=0.3",
+   "view": "side",
+   "face": "k:standard",
+   "mouth": null,
+   "moveName": "Big hello (wave/A)",
+   "handsCardPx": [
+    [
+     415.5053598676668,
+     1112.9272149717026
+    ],
+    [
+     663.5275047256678,
+     753.4178977049398
+    ]
+   ],
+   "shiftPx": 0,
+   "note": "wave/A side (withdrawal)"
+  }
+ ],
+ "publish": {
+  "size": "533x1000 Lanczos from 800x1500 screenshots",
+  "voice": "voice_trim.wav (emu30 voice/voice_trim.wav, her generated Edge TTS take)",
+  "words": "words.json (108 words, last ends 29.2s)"
+ }
+}
